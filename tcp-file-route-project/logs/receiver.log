@@ -1,0 +1,33 @@
+2025-11-24 10:51:31,426 INFO receiver Receiver listening on 0.0.0.0:9001, writing to /data
+2025-11-24 10:51:31,504 INFO receiver Accepted connection from ('172.21.0.2', 38096)
+2025-11-24 10:51:31,506 INFO receiver Receiving file: test.txt size=20 bytes
+2025-11-24 10:51:31,512 INFO receiver Progress: 20/20 bytes
+2025-11-24 10:51:31,515 INFO receiver Receive finished: wrote 20 bytes to /data/test.txt
+2025-11-24 10:51:31,546 INFO receiver Received file sha256=7004ee0050626e18f69db4ba67a77827e6f02af481133043f12332f4bd1343c0
+2025-11-24 10:52:21,620 INFO receiver Accepted connection from ('172.21.0.2', 58606)
+2025-11-24 10:52:21,623 INFO receiver Receiving file: test.txt size=20 bytes
+2025-11-24 10:52:21,631 INFO receiver Progress: 20/20 bytes
+2025-11-24 10:52:21,634 INFO receiver Receive finished: wrote 20 bytes to /data/test.txt
+2025-11-24 10:52:21,640 INFO receiver Received file sha256=7004ee0050626e18f69db4ba67a77827e6f02af481133043f12332f4bd1343c0
+2025-11-24 10:53:20,594 INFO receiver Accepted connection from ('172.21.0.2', 56536)
+2025-11-24 10:53:20,597 INFO receiver Receiving file: Task.txt size=0 bytes
+2025-11-24 10:53:20,603 INFO receiver Receive finished: wrote 0 bytes to /data/Task.txt
+2025-11-24 10:53:20,609 INFO receiver Received file sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2025-11-24 10:57:36,920 INFO receiver Receiver listening on 0.0.0.0:9001, writing to /data
+2025-11-24 10:58:10,597 INFO receiver Receiver listening on 0.0.0.0:9001, writing to /data
+2025-11-24 10:58:10,686 INFO receiver Accepted connection from ('172.21.0.2', 40012)
+2025-11-24 10:58:10,690 INFO receiver Receiving file: Task.txt size=87 bytes
+2025-11-24 10:58:10,696 INFO receiver Progress: 87/87 bytes
+2025-11-24 10:58:10,700 INFO receiver Receive finished: wrote 87 bytes to /data/Task.txt
+2025-11-24 10:58:10,731 INFO receiver Received file sha256=dae4995555d4171468e99fab67437c3c9478385eb3015e00023f8a9fa7cd6a26
+2025-11-24 10:59:19,529 INFO receiver Receiver listening on 0.0.0.0:9001, writing to /data
+2025-11-24 10:59:51,321 INFO receiver Accepted connection from ('172.21.0.2', 41020)
+2025-11-24 10:59:51,323 INFO receiver Receiving file: Task.txt size=87 bytes
+2025-11-24 10:59:51,328 INFO receiver Progress: 87/87 bytes
+2025-11-24 10:59:51,331 INFO receiver Receive finished: wrote 87 bytes to /data/Task.txt
+2025-11-24 10:59:51,336 INFO receiver Received file sha256=dae4995555d4171468e99fab67437c3c9478385eb3015e00023f8a9fa7cd6a26
+2025-11-24 11:00:43,189 INFO receiver Accepted connection from ('172.21.0.2', 54370)
+2025-11-24 11:00:43,191 INFO receiver Receiving file: Task2.txt size=55 bytes
+2025-11-24 11:00:43,197 INFO receiver Progress: 55/55 bytes
+2025-11-24 11:00:43,199 INFO receiver Receive finished: wrote 55 bytes to /data/Task2.txt
+2025-11-24 11:00:43,227 INFO receiver Received file sha256=b4ff1e855182945500d57c287c9370e63425294d804108fe42678e7ab54e41cb

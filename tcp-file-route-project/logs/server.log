@@ -1,0 +1,49 @@
+2025-11-24 10:40:02,167 INFO server Server listening on 0.0.0.0:9000, forwarding to receiver:9001
+2025-11-24 10:51:31,376 INFO server Server listening on 0.0.0.0:9000, forwarding to receiver:9001
+2025-11-24 10:51:31,496 INFO server Accepted connection from ('172.21.0.4', 35464)
+2025-11-24 10:51:31,498 INFO server Header received from ('172.21.0.4', 35464): filename=test.txt filesize=20
+2025-11-24 10:51:31,500 INFO server Connecting to receiver at receiver:9001
+2025-11-24 10:51:31,504 INFO server Forward progress for ('172.21.0.4', 35464): 20/20 bytes (100.00%)
+2025-11-24 10:51:31,506 INFO server Forward complete for ('172.21.0.4', 35464). forwarded=20 elapsed=0.00s
+2025-11-24 10:51:31,521 INFO server Connection closed: ('172.21.0.4', 35464)
+2025-11-24 10:52:21,613 INFO server Accepted connection from ('172.21.0.4', 49194)
+2025-11-24 10:52:21,615 INFO server Header received from ('172.21.0.4', 49194): filename=test.txt filesize=20
+2025-11-24 10:52:21,617 INFO server Connecting to receiver at receiver:9001
+2025-11-24 10:52:21,620 INFO server Forward progress for ('172.21.0.4', 49194): 20/20 bytes (100.00%)
+2025-11-24 10:52:21,622 INFO server Forward complete for ('172.21.0.4', 49194). forwarded=20 elapsed=0.00s
+2025-11-24 10:52:21,626 INFO server Connection closed: ('172.21.0.4', 49194)
+2025-11-24 10:53:20,583 INFO server Accepted connection from ('172.21.0.4', 34052)
+2025-11-24 10:53:20,586 INFO server Header received from ('172.21.0.4', 34052): filename=Task.txt filesize=0
+2025-11-24 10:53:20,587 INFO server Connecting to receiver at receiver:9001
+2025-11-24 10:53:20,593 INFO server Forward complete for ('172.21.0.4', 34052). forwarded=0 elapsed=0.00s
+2025-11-24 10:53:20,596 INFO server Connection closed: ('172.21.0.4', 34052)
+2025-11-24 10:57:36,823 INFO server Server listening on 0.0.0.0:9000, forwarding to receiver:9001
+2025-11-24 10:58:10,493 INFO server Server listening on 0.0.0.0:9000, forwarding to receiver:9001
+2025-11-24 10:58:10,677 INFO server Accepted connection from ('172.21.0.4', 52058)
+2025-11-24 10:58:10,679 INFO server Header received from ('172.21.0.4', 52058): filename=Task.txt filesize=87
+2025-11-24 10:58:10,680 INFO server Connecting to receiver at receiver:9001
+2025-11-24 10:58:10,685 INFO server Forward progress for ('172.21.0.4', 52058): 87/87 bytes (100.00%)
+2025-11-24 10:58:10,688 INFO server Forward complete for ('172.21.0.4', 52058). forwarded=87 elapsed=0.00s
+2025-11-24 10:58:10,691 INFO server Connection closed: ('172.21.0.4', 52058)
+2025-11-24 10:59:19,419 INFO server Server listening on 0.0.0.0:9000, forwarding to receiver:9001
+2025-11-24 10:59:19,501 INFO server Accepted connection from ('172.21.0.4', 48266)
+2025-11-24 10:59:19,503 INFO server Header received from ('172.21.0.4', 48266): filename=Task.txt filesize=87
+2025-11-24 10:59:19,504 INFO server Connecting to receiver at receiver:9001
+2025-11-24 10:59:19,507 ERROR server Error handling client ('172.21.0.4', 48266): [Errno 111] Connection refused
+Traceback (most recent call last):
+  File "/app/server.py", line 67, in handle_client
+    r.connect((RECEIVER_HOST, RECEIVER_PORT))
+ConnectionRefusedError: [Errno 111] Connection refused
+2025-11-24 10:59:19,561 INFO server Connection closed: ('172.21.0.4', 48266)
+2025-11-24 10:59:51,314 INFO server Accepted connection from ('172.21.0.4', 37058)
+2025-11-24 10:59:51,315 INFO server Header received from ('172.21.0.4', 37058): filename=Task.txt filesize=87
+2025-11-24 10:59:51,317 INFO server Connecting to receiver at receiver:9001
+2025-11-24 10:59:51,321 INFO server Forward progress for ('172.21.0.4', 37058): 87/87 bytes (100.00%)
+2025-11-24 10:59:51,323 INFO server Forward complete for ('172.21.0.4', 37058). forwarded=87 elapsed=0.00s
+2025-11-24 10:59:51,325 INFO server Connection closed: ('172.21.0.4', 37058)
+2025-11-24 11:00:43,183 INFO server Accepted connection from ('172.21.0.4', 54228)
+2025-11-24 11:00:43,185 INFO server Header received from ('172.21.0.4', 54228): filename=Task2.txt filesize=55
+2025-11-24 11:00:43,186 INFO server Connecting to receiver at receiver:9001
+2025-11-24 11:00:43,189 INFO server Forward progress for ('172.21.0.4', 54228): 55/55 bytes (100.00%)
+2025-11-24 11:00:43,191 INFO server Forward complete for ('172.21.0.4', 54228). forwarded=55 elapsed=0.00s
+2025-11-24 11:00:43,194 INFO server Connection closed: ('172.21.0.4', 54228)

@@ -1,0 +1,55 @@
+2025-11-24 10:51:31,454 INFO sender Sender started
+2025-11-24 10:51:31,462 INFO sender Preparing to send file=test.txt size=20
+2025-11-24 10:51:31,488 INFO sender sha256=7004ee0050626e18f69db4ba67a77827e6f02af481133043f12332f4bd1343c0
+2025-11-24 10:51:31,491 INFO sender Connecting to server server:9000
+2025-11-24 10:51:31,495 INFO sender Connected. Sending header...
+2025-11-24 10:51:31,501 INFO sender Progress: 20/20 bytes (100.00%)
+2025-11-24 10:51:31,503 INFO sender Send complete. sent=20 elapsed=0.01s speed=3262.65 B/s
+2025-11-24 10:51:31,505 INFO sender File test.txt sent successfully; sha256=7004ee0050626e18f69db4ba67a77827e6f02af481133043f12332f4bd1343c0
+2025-11-24 10:52:21,594 INFO sender Sender started
+2025-11-24 10:52:21,601 INFO sender Preparing to send file=test.txt size=20
+2025-11-24 10:52:21,607 INFO sender sha256=7004ee0050626e18f69db4ba67a77827e6f02af481133043f12332f4bd1343c0
+2025-11-24 10:52:21,608 INFO sender Connecting to server server:9000
+2025-11-24 10:52:21,612 INFO sender Connected. Sending header...
+2025-11-24 10:52:21,618 INFO sender Progress: 20/20 bytes (100.00%)
+2025-11-24 10:52:21,622 INFO sender Send complete. sent=20 elapsed=0.01s speed=2795.27 B/s
+2025-11-24 10:52:21,624 INFO sender File test.txt sent successfully; sha256=7004ee0050626e18f69db4ba67a77827e6f02af481133043f12332f4bd1343c0
+2025-11-24 10:53:20,562 INFO sender Sender started
+2025-11-24 10:53:20,570 INFO sender Preparing to send file=Task.txt size=0
+2025-11-24 10:53:20,575 INFO sender sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2025-11-24 10:53:20,577 INFO sender Connecting to server server:9000
+2025-11-24 10:53:20,580 INFO sender Connected. Sending header...
+2025-11-24 10:53:20,586 INFO sender Send complete. sent=0 elapsed=0.00s speed=0.00 B/s
+2025-11-24 10:53:20,587 INFO sender File Task.txt sent successfully; sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2025-11-24 10:58:10,638 INFO sender Sender started
+2025-11-24 10:58:10,648 INFO sender Preparing to send file=Task.txt size=87
+2025-11-24 10:58:10,670 INFO sender sha256=dae4995555d4171468e99fab67437c3c9478385eb3015e00023f8a9fa7cd6a26
+2025-11-24 10:58:10,671 INFO sender Connecting to server server:9000
+2025-11-24 10:58:10,676 INFO sender Connected. Sending header...
+2025-11-24 10:58:10,681 INFO sender Progress: 87/87 bytes (100.00%)
+2025-11-24 10:58:10,687 INFO sender Send complete. sent=87 elapsed=0.01s speed=10712.95 B/s
+2025-11-24 10:58:10,689 INFO sender File Task.txt sent successfully; sha256=dae4995555d4171468e99fab67437c3c9478385eb3015e00023f8a9fa7cd6a26
+2025-11-24 10:59:19,481 INFO sender Sender started
+2025-11-24 10:59:19,489 INFO sender Preparing to send file=Task.txt size=87
+2025-11-24 10:59:19,496 INFO sender sha256=dae4995555d4171468e99fab67437c3c9478385eb3015e00023f8a9fa7cd6a26
+2025-11-24 10:59:19,497 INFO sender Connecting to server server:9000
+2025-11-24 10:59:19,500 INFO sender Connected. Sending header...
+2025-11-24 10:59:19,505 INFO sender Progress: 87/87 bytes (100.00%)
+2025-11-24 10:59:19,508 INFO sender Send complete. sent=87 elapsed=0.01s speed=14602.60 B/s
+2025-11-24 10:59:19,510 INFO sender File Task.txt sent successfully; sha256=dae4995555d4171468e99fab67437c3c9478385eb3015e00023f8a9fa7cd6a26
+2025-11-24 10:59:51,295 INFO sender Sender started
+2025-11-24 10:59:51,303 INFO sender Preparing to send file=Task.txt size=87
+2025-11-24 10:59:51,308 INFO sender sha256=dae4995555d4171468e99fab67437c3c9478385eb3015e00023f8a9fa7cd6a26
+2025-11-24 10:59:51,310 INFO sender Connecting to server server:9000
+2025-11-24 10:59:51,313 INFO sender Connected. Sending header...
+2025-11-24 10:59:51,319 INFO sender Progress: 87/87 bytes (100.00%)
+2025-11-24 10:59:51,322 INFO sender Send complete. sent=87 elapsed=0.01s speed=12787.51 B/s
+2025-11-24 10:59:51,323 INFO sender File Task.txt sent successfully; sha256=dae4995555d4171468e99fab67437c3c9478385eb3015e00023f8a9fa7cd6a26
+2025-11-24 11:00:43,142 INFO sender Sender started
+2025-11-24 11:00:43,151 INFO sender Preparing to send file=Task2.txt size=55
+2025-11-24 11:00:43,177 INFO sender sha256=b4ff1e855182945500d57c287c9370e63425294d804108fe42678e7ab54e41cb
+2025-11-24 11:00:43,179 INFO sender Connecting to server server:9000
+2025-11-24 11:00:43,182 INFO sender Connected. Sending header...
+2025-11-24 11:00:43,187 INFO sender Progress: 55/55 bytes (100.00%)
+2025-11-24 11:00:43,190 INFO sender Send complete. sent=55 elapsed=0.01s speed=9521.49 B/s
+2025-11-24 11:00:43,192 INFO sender File Task2.txt sent successfully; sha256=b4ff1e855182945500d57c287c9370e63425294d804108fe42678e7ab54e41cb

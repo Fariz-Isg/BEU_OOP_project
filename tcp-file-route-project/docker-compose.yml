@@ -1,0 +1,65 @@
+version: "3.8"
+services:
+  sender:
+    build: ./sender
+    container_name: sender
+    networks:
+      - tnet
+    volumes:
+      - ./data/sender:/data
+      - ./logs:/logs
+    environment:
+      - SERVER_HOST=server
+      - SERVER_PORT=9000
+      - CHUNK_SIZE=4096
+    restart: on-failure
+    healthcheck:
+      test: ["CMD-SHELL", "test -f /tmp/healthy || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  server:
+    build: ./server
+    container_name: server
+    networks:
+      - tnet
+    volumes:
+      - ./logs:/logs
+    environment:
+      - LISTEN_HOST=0.0.0.0
+      - LISTEN_PORT=9000
+      - RECEIVER_HOST=receiver
+      - RECEIVER_PORT=9001
+      - CHUNK_SIZE=4096
+    ports:
+      - "9000:9000"   # optional: expose server for local tests
+    restart: on-failure
+    healthcheck:
+      test: ["CMD-SHELL", "test -f /tmp/healthy || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  receiver:
+    build: ./receiver
+    container_name: receiver
+    networks:
+      - tnet
+    volumes:
+      - ./data/receiver:/data
+      - ./logs:/logs
+    environment:
+      - LISTEN_HOST=0.0.0.0
+      - LISTEN_PORT=9001
+      - CHUNK_SIZE=4096
+    restart: on-failure
+    healthcheck:
+      test: ["CMD-SHELL", "test -f /tmp/healthy || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+networks:
+  tnet:
+    driver: bridge
